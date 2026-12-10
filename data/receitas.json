@@ -1,0 +1,465 @@
+[
+  {
+    "id": "caldo-verde-tradicional",
+    "nome": "Caldo Verde Tradicional",
+    "categoria": "Entradas",
+    "porcoes": 4,
+    "tempo_minutos": 35,
+    "dificuldade": "Fácil",
+    "ingredientes": [
+      {"nome": "Batata", "quantidade": 600, "unidade": "g"},
+      {"nome": "Cebola", "quantidade": 1, "unidade": "unid."},
+      {"nome": "Alho", "quantidade": 2, "unidade": "dente"},
+      {"nome": "Couve-galega ripada", "quantidade": 250, "unidade": "g"},
+      {"nome": "Chouriço de carne", "quantidade": 120, "unidade": "g"},
+      {"nome": "Azeite", "quantidade": 40, "unidade": "ml"},
+      {"nome": "Água", "quantidade": 1.2, "unidade": "L"},
+      {"nome": "Sal", "quantidade": null, "unidade": "q.b."}
+    ],
+    "passos": [
+      "Descasque e corte as batatas, a cebola e os dentes de alho em pedaços.",
+      "Coloque tudo numa panela com a água, metade do azeite e sal, e deixe cozer cerca de 20 minutos.",
+      "Triture a base com a varinha mágica até obter um creme liso e homogéneo.",
+      "Leve novamente ao lume, junte a couve-galega bem lavada e deixe cozer por 5 a 7 minutos.",
+      "Sirva quente com rodelas de chouriço e um fio do restante azeite."
+    ],
+    "notas": "Fica ainda melhor acompanhado com broa de milho."
+  },
+  {
+    "id": "sopa-de-tomate-com-ovo-escalfado",
+    "nome": "Sopa de Tomate com Ovo Escalfado",
+    "categoria": "Entradas",
+    "porcoes": 4,
+    "tempo_minutos": 30,
+    "dificuldade": "Fácil",
+    "ingredientes": [
+      {"nome": "Tomate maduro", "quantidade": 800, "unidade": "g"},
+      {"nome": "Cebola", "quantidade": 1, "unidade": "unid."},
+      {"nome": "Alho", "quantidade": 2, "unidade": "dente"},
+      {"nome": "Azeite", "quantidade": 30, "unidade": "ml"},
+      {"nome": "Ovos", "quantidade": 4, "unidade": "unid."},
+      {"nome": "Água", "quantidade": 750, "unidade": "ml"},
+      {"nome": "Oregãos", "quantidade": 1, "unidade": "c. chá"},
+      {"nome": "Sal", "quantidade": null, "unidade": "q.b."},
+      {"nome": "Pimenta preta", "quantidade": null, "unidade": "q.b."}
+    ],
+    "passos": [
+      "Refogue a cebola e o alho picados no azeite até ficarem translúcidos.",
+      "Junte o tomate cortado em cubos, tempere com sal, pimenta e oregãos e deixe cozinhar 10 minutos.",
+      "Adicione a água quente, ferva por mais 10 minutos e triture até ficar cremoso.",
+      "Baixe o lume, parta os ovos cuidadosamente para dentro da sopa e deixe escalfar cerca de 4 minutos.",
+      "Sirva de imediato com pão torrado."
+    ],
+    "notas": "Pode acrescentar folhas frescas de manjericão no momento de servir."
+  },
+  {
+    "id": "bruschetta-de-tomate-e-manjericao",
+    "nome": "Bruschetta de Tomate e Manjericão",
+    "categoria": "Entradas",
+    "porcoes": 4,
+    "tempo_minutos": 15,
+    "dificuldade": "Fácil",
+    "ingredientes": [
+      {"nome": "Pão rústico", "quantidade": 8, "unidade": "fatia"},
+      {"nome": "Tomate maduro", "quantidade": 350, "unidade": "g"},
+      {"nome": "Alho", "quantidade": 2, "unidade": "dente"},
+      {"nome": "Manjericão fresco", "quantidade": 1, "unidade": "ramo"},
+      {"nome": "Azeite", "quantidade": 45, "unidade": "ml"},
+      {"nome": "Sal", "quantidade": null, "unidade": "q.b."},
+      {"nome": "Pimenta preta", "quantidade": null, "unidade": "q.b."}
+    ],
+    "passos": [
+      "Corte o tomate em cubinhos pequenos, retirando o excesso de sementes, e envolva com manjericão picado, azeite, sal e pimenta.",
+      "Torre as fatias de pão no forno ou na torradeira até ficarem estaladiças.",
+      "Esfregue um dente de alho cortado ao meio sobre cada fatia de pão ainda quente.",
+      "Distribua a mistura de tomate por cima das fatias e sirva logo para manter o pão crocante."
+    ],
+    "notas": "Excelente entrada rápida para partilhar."
+  },
+  {
+    "id": "pate-de-atum-caseiro",
+    "nome": "Patê de Atum Caseiro",
+    "categoria": "Entradas",
+    "porcoes": 4,
+    "tempo_minutos": 10,
+    "dificuldade": "Fácil",
+    "ingredientes": [
+      {"nome": "Atum em conserva", "quantidade": 240, "unidade": "g"},
+      {"nome": "Maionese", "quantidade": 4, "unidade": "c. sopa"},
+      {"nome": "Cebola", "quantidade": 0.5, "unidade": "unid."},
+      {"nome": "Salsa fresca", "quantidade": 1, "unidade": "ramo"},
+      {"nome": "Sumo de limão", "quantidade": 1, "unidade": "c. sopa"},
+      {"nome": "Pimenta preta", "quantidade": null, "unidade": "q.b."}
+    ],
+    "passos": [
+      "Escorra muito bem o atum em conserva.",
+      "Pique finamente a cebola e a salsa.",
+      "Coloque todos os ingredientes numa taça e misture com um garfo (ou triture rapidamente para textura mais fina).",
+      "Retifique o tempero com sumo de limão e pimenta e leve ao frigorífico 15 minutos antes de servir."
+    ],
+    "notas": "Sirva com tostas, grissinos ou palitos de cenoura."
+  },
+  {
+    "id": "bacalhau-a-bras",
+    "nome": "Bacalhau à Brás",
+    "categoria": "Pratos Principais",
+    "porcoes": 4,
+    "tempo_minutos": 40,
+    "dificuldade": "Média",
+    "ingredientes": [
+      {"nome": "Bacalhau demolhado desfiado", "quantidade": 500, "unidade": "g"},
+      {"nome": "Batata palha", "quantidade": 300, "unidade": "g"},
+      {"nome": "Ovos", "quantidade": 6, "unidade": "unid."},
+      {"nome": "Cebola", "quantidade": 2, "unidade": "unid."},
+      {"nome": "Alho", "quantidade": 3, "unidade": "dente"},
+      {"nome": "Azeite", "quantidade": 80, "unidade": "ml"},
+      {"nome": "Salsa fresca", "quantidade": 1, "unidade": "ramo"},
+      {"nome": "Azeitonas pretas", "quantidade": 60, "unidade": "g"},
+      {"nome": "Sal", "quantidade": null, "unidade": "q.b."},
+      {"nome": "Pimenta preta", "quantidade": null, "unidade": "q.b."}
+    ],
+    "passos": [
+      "Corte as cebolas em meias-luas finas e pique o alho.",
+      "Refogue a cebola e o alho no azeite em lume brando até a cebola ficar bem macia.",
+      "Junte o bacalhau desfiado, envolva bem e deixe cozinhar cerca de 5 minutos.",
+      "Adicione a batata palha e misture delicadamente.",
+      "Bata os ovos com uma pitada de sal e pimenta, reduza o lume para o mínimo e envolva tudo rapidamente até ficar cremoso sem secar.",
+      "Polvilhe com salsa picada e decore com azeitonas pretas."
+    ],
+    "notas": "O segredo está em desligar o lume antes de os ovos cozerem por completo."
+  },
+  {
+    "id": "frango-assado-com-batatas",
+    "nome": "Frango Assado com Batatas e Limão",
+    "categoria": "Pratos Principais",
+    "porcoes": 4,
+    "tempo_minutos": 65,
+    "dificuldade": "Fácil",
+    "ingredientes": [
+      {"nome": "Pernas de frango", "quantidade": 1, "unidade": "kg"},
+      {"nome": "Batata", "quantidade": 800, "unidade": "g"},
+      {"nome": "Cebola", "quantidade": 1, "unidade": "unid."},
+      {"nome": "Alho", "quantidade": 4, "unidade": "dente"},
+      {"nome": "Azeite", "quantidade": 50, "unidade": "ml"},
+      {"nome": "Sumo de limão", "quantidade": 3, "unidade": "c. sopa"},
+      {"nome": "Colorau", "quantidade": 2, "unidade": "c. chá"},
+      {"nome": "Sal", "quantidade": null, "unidade": "q.b."},
+      {"nome": "Pimenta preta", "quantidade": null, "unidade": "q.b."}
+    ],
+    "passos": [
+      "Pré-aqueça o forno a 200 °C.",
+      "Num tabuleiro, tempere o frango e as batatas cortadas em gomos com alho esmagado, sumo de limão, colorau, azeite, sal e pimenta.",
+      "Espalhe a cebola em rodelas por entre as batatas.",
+      "Leve ao forno durante 50 a 55 minutos, virando a meio do tempo e regando com o próprio molho.",
+      "Sirva quente com uma salada verde."
+    ],
+    "notas": "Se quiser a pele extra crocante, ligue o grill nos últimos 5 minutos."
+  },
+  {
+    "id": "esparguete-a-bolonhesa",
+    "nome": "Esparguete à Bolonhesa",
+    "categoria": "Pratos Principais",
+    "porcoes": 4,
+    "tempo_minutos": 40,
+    "dificuldade": "Fácil",
+    "ingredientes": [
+      {"nome": "Esparguete", "quantidade": 400, "unidade": "g"},
+      {"nome": "Carne picada de vaca", "quantidade": 500, "unidade": "g"},
+      {"nome": "Tomate pelado", "quantidade": 400, "unidade": "g"},
+      {"nome": "Cebola", "quantidade": 1, "unidade": "unid."},
+      {"nome": "Alho", "quantidade": 2, "unidade": "dente"},
+      {"nome": "Cenoura", "quantidade": 1, "unidade": "unid."},
+      {"nome": "Azeite", "quantidade": 30, "unidade": "ml"},
+      {"nome": "Oregãos", "quantidade": 1, "unidade": "c. chá"},
+      {"nome": "Sal", "quantidade": null, "unidade": "q.b."},
+      {"nome": "Pimenta preta", "quantidade": null, "unidade": "q.b."}
+    ],
+    "passos": [
+      "Pique a cebola, o alho e rale a cenoura. Refogue tudo no azeite durante 5 minutos.",
+      "Adicione a carne picada e salteie em lume médio-alto até perder a cor rosada.",
+      "Junte o tomate pelado triturado, os oregãos, sal e pimenta, e deixe apurar em lume brando durante 20 minutos.",
+      "Coza o esparguete em água abundante com sal conforme as instruções da embalagem.",
+      "Escorra a massa, envolva com o molho bolonhesa e sirva."
+    ],
+    "notas": "Pode polvilhar com queijo parmesão ralado ao servir."
+  },
+  {
+    "id": "arroz-de-atum-no-forno",
+    "nome": "Arroz de Atum Gratinado no Forno",
+    "categoria": "Pratos Principais",
+    "porcoes": 4,
+    "tempo_minutos": 45,
+    "dificuldade": "Fácil",
+    "ingredientes": [
+      {"nome": "Arroz agulha", "quantidade": 300, "unidade": "g"},
+      {"nome": "Atum em conserva", "quantidade": 360, "unidade": "g"},
+      {"nome": "Tomate pelado", "quantidade": 400, "unidade": "g"},
+      {"nome": "Cebola", "quantidade": 1, "unidade": "unid."},
+      {"nome": "Alho", "quantidade": 2, "unidade": "dente"},
+      {"nome": "Azeite", "quantidade": 30, "unidade": "ml"},
+      {"nome": "Queijo ralado", "quantidade": 150, "unidade": "g"},
+      {"nome": "Água", "quantidade": 600, "unidade": "ml"},
+      {"nome": "Sal", "quantidade": null, "unidade": "q.b."}
+    ],
+    "passos": [
+      "Refogue a cebola e o alho picados no azeite.",
+      "Junte o tomate pelado, deixe cozinhar 5 minutos e acrescente o arroz e a água quente temperada com sal.",
+      "Coza em lume brando durante 12 minutos até o arroz ficar quase cozido.",
+      "Envolva o atum escorrido, transfira para um tabuleiro de forno e cubra com o queijo ralado.",
+      "Leve ao forno a 200 °C por cerca de 15 minutos até gratinar."
+    ],
+    "notas": "Prato económico e ótimo para aproveitar sobras de arroz cozido."
+  },
+  {
+    "id": "bifes-de-peru-com-cogumelos-e-natas",
+    "nome": "Bifes de Peru com Cogumelos e Natas",
+    "categoria": "Pratos Principais",
+    "porcoes": 4,
+    "tempo_minutos": 30,
+    "dificuldade": "Fácil",
+    "ingredientes": [
+      {"nome": "Bifes de peru", "quantidade": 600, "unidade": "g"},
+      {"nome": "Cogumelos frescos", "quantidade": 300, "unidade": "g"},
+      {"nome": "Natas culinárias", "quantidade": 200, "unidade": "ml"},
+      {"nome": "Alho", "quantidade": 2, "unidade": "dente"},
+      {"nome": "Manteiga", "quantidade": 25, "unidade": "g"},
+      {"nome": "Azeite", "quantidade": 20, "unidade": "ml"},
+      {"nome": "Sumo de limão", "quantidade": 1, "unidade": "c. sopa"},
+      {"nome": "Sal", "quantidade": null, "unidade": "q.b."},
+      {"nome": "Pimenta preta", "quantidade": null, "unidade": "q.b."}
+    ],
+    "passos": [
+      "Tempere os bifes de peru com sal, pimenta e sumo de limão.",
+      "Aqueça o azeite e metade da manteiga numa frigideira larga e aloure os bifes de ambos os lados; reserve.",
+      "Na mesma frigideira, salteie os cogumelos laminados e o alho picado na restante manteiga.",
+      "Verta as natas, envolva bem e devolva os bifes à frigideira por 5 minutos em lume brando até o molho engrossar."
+    ],
+    "notas": "Combina muito bem com arroz branco solto ou puré de batata."
+  },
+  {
+    "id": "salmao-grelhado-com-pure-de-batata",
+    "nome": "Salmão Grelhado com Puré de Batata",
+    "categoria": "Pratos Principais",
+    "porcoes": 2,
+    "tempo_minutos": 35,
+    "dificuldade": "Fácil",
+    "ingredientes": [
+      {"nome": "Lombos de salmão", "quantidade": 350, "unidade": "g"},
+      {"nome": "Batata", "quantidade": 500, "unidade": "g"},
+      {"nome": "Leite", "quantidade": 100, "unidade": "ml"},
+      {"nome": "Manteiga", "quantidade": 30, "unidade": "g"},
+      {"nome": "Azeite", "quantidade": 15, "unidade": "ml"},
+      {"nome": "Sumo de limão", "quantidade": 1, "unidade": "c. sopa"},
+      {"nome": "Sal", "quantidade": null, "unidade": "q.b."},
+      {"nome": "Pimenta preta", "quantidade": null, "unidade": "q.b."}
+    ],
+    "passos": [
+      "Descasque as batatas, corte-as em cubos e coza-as em água com sal cerca de 18 minutos.",
+      "Escorra as batatas e reduza-as a puré com a manteiga e o leite morno.",
+      "Tempere o salmão com sal, pimenta, azeite e sumo de limão.",
+      "Grelhe os lombos numa frigideira antiaderente bem quente durante 3 a 4 minutos de cada lado.",
+      "Sirva o salmão sobre o puré cremoso."
+    ],
+    "notas": "Não cozinhe o salmão em excesso para manter o interior suculento."
+  },
+  {
+    "id": "caril-de-grao-de-bico-e-espinafres",
+    "nome": "Caril de Grão-de-Bico e Espinafres",
+    "categoria": "Vegetariano",
+    "porcoes": 4,
+    "tempo_minutos": 30,
+    "dificuldade": "Fácil",
+    "ingredientes": [
+      {"nome": "Grão-de-bico cozido", "quantidade": 500, "unidade": "g"},
+      {"nome": "Espinafres frescos", "quantidade": 200, "unidade": "g"},
+      {"nome": "Leite de coco", "quantidade": 400, "unidade": "ml"},
+      {"nome": "Tomate pelado", "quantidade": 250, "unidade": "g"},
+      {"nome": "Cebola", "quantidade": 1, "unidade": "unid."},
+      {"nome": "Alho", "quantidade": 2, "unidade": "dente"},
+      {"nome": "Caril em pó", "quantidade": 2, "unidade": "c. chá"},
+      {"nome": "Azeite", "quantidade": 20, "unidade": "ml"},
+      {"nome": "Sal", "quantidade": null, "unidade": "q.b."}
+    ],
+    "passos": [
+      "Refogue a cebola e o alho picados no azeite até dourarem ligeiramente.",
+      "Polvilhe o caril em pó e mexa 30 segundos para libertar o aroma.",
+      "Junte o tomate pelado e o grão-de-bico escorrido, envolvendo bem.",
+      "Adicione o leite de coco e deixe cozinhar em lume brando durante 12 minutos.",
+      "Incorpore os espinafres frescos nos últimos 2 minutos até murcharem e retifique o sal."
+    ],
+    "notas": "Acompanhe com arroz basmati ou pão naan."
+  },
+  {
+    "id": "omelete-de-cogumelos-e-espinafres",
+    "nome": "Omelete de Cogumelos, Espinafres e Queijo",
+    "categoria": "Vegetariano",
+    "porcoes": 2,
+    "tempo_minutos": 15,
+    "dificuldade": "Fácil",
+    "ingredientes": [
+      {"nome": "Ovos", "quantidade": 4, "unidade": "unid."},
+      {"nome": "Cogumelos frescos", "quantidade": 150, "unidade": "g"},
+      {"nome": "Espinafres frescos", "quantidade": 80, "unidade": "g"},
+      {"nome": "Queijo ralado", "quantidade": 60, "unidade": "g"},
+      {"nome": "Azeite", "quantidade": 15, "unidade": "ml"},
+      {"nome": "Sal", "quantidade": null, "unidade": "q.b."},
+      {"nome": "Pimenta preta", "quantidade": null, "unidade": "q.b."}
+    ],
+    "passos": [
+      "Salteie os cogumelos laminados no azeite durante 4 minutos e junte os espinafres até murcharem.",
+      "Bata os ovos numa taça com sal e pimenta.",
+      "Verta os ovos sobre os legumes na frigideira em lume brando.",
+      "Quando começar a firmar, polvilhe com queijo ralado, dobre a omelete ao meio e sirva de imediato."
+    ],
+    "notas": "Ideal para um jantar rápido e nutritivo."
+  },
+  {
+    "id": "massa-com-pesto-e-tomate-cherry",
+    "nome": "Massa com Pesto de Manjericão e Tomate Cherry",
+    "categoria": "Vegetariano",
+    "porcoes": 3,
+    "tempo_minutos": 20,
+    "dificuldade": "Fácil",
+    "ingredientes": [
+      {"nome": "Massa fusilli", "quantidade": 300, "unidade": "g"},
+      {"nome": "Tomate cherry", "quantidade": 250, "unidade": "g"},
+      {"nome": "Manjericão fresco", "quantidade": 2, "unidade": "ramo"},
+      {"nome": "Queijo parmesão", "quantidade": 60, "unidade": "g"},
+      {"nome": "Nozes", "quantidade": 40, "unidade": "g"},
+      {"nome": "Alho", "quantidade": 1, "unidade": "dente"},
+      {"nome": "Azeite", "quantidade": 60, "unidade": "ml"},
+      {"nome": "Sal", "quantidade": null, "unidade": "q.b."}
+    ],
+    "passos": [
+      "Coza a massa em água abundante com sal até ficar al dente.",
+      "Entretanto, triture o manjericão, as nozes, o alho, o queijo parmesão e o azeite até obter um molho pesto cremoso.",
+      "Corte os tomates cherry ao meio.",
+      "Escorra a massa guardando 2 colheres de sopa da água de cozedura e envolva tudo com o pesto e o tomate."
+    ],
+    "notas": "Pode substituir as nozes por pinhões."
+  },
+  {
+    "id": "salada-mediterranica-de-quinoa-e-grao",
+    "nome": "Salada Mediterrânica de Quinoa e Grão",
+    "categoria": "Vegetariano",
+    "porcoes": 3,
+    "tempo_minutos": 25,
+    "dificuldade": "Fácil",
+    "ingredientes": [
+      {"nome": "Quinoa", "quantidade": 180, "unidade": "g"},
+      {"nome": "Grão-de-bico cozido", "quantidade": 250, "unidade": "g"},
+      {"nome": "Tomate cherry", "quantidade": 200, "unidade": "g"},
+      {"nome": "Pepino", "quantidade": 1, "unidade": "unid."},
+      {"nome": "Queijo feta", "quantidade": 120, "unidade": "g"},
+      {"nome": "Azeitonas pretas", "quantidade": 50, "unidade": "g"},
+      {"nome": "Azeite", "quantidade": 30, "unidade": "ml"},
+      {"nome": "Sumo de limão", "quantidade": 2, "unidade": "c. sopa"},
+      {"nome": "Sal", "quantidade": null, "unidade": "q.b."}
+    ],
+    "passos": [
+      "Lave bem a quinoa e coza-a no dobro do volume de água com sal cerca de 15 minutos; deixe arrefecer.",
+      "Corte o pepino em cubos, os tomates cherry ao meio e esfarele o queijo feta.",
+      "Misture a quinoa fria com o grão-de-bico, os legumes, as azeitonas e o queijo feta.",
+      "Tempere com azeite, sumo de limão e sal mesmo antes de servir."
+    ],
+    "notas": "Conserva-se perfeitamente no frigorífico para marmitas durante 2 dias."
+  },
+  {
+    "id": "bolo-de-iogurte-classico",
+    "nome": "Bolo de Iogurte Clássico",
+    "categoria": "Sobremesas",
+    "porcoes": 8,
+    "tempo_minutos": 45,
+    "dificuldade": "Fácil",
+    "ingredientes": [
+      {"nome": "Iogurte natural", "quantidade": 125, "unidade": "g"},
+      {"nome": "Ovos", "quantidade": 4, "unidade": "unid."},
+      {"nome": "Açúcar", "quantidade": 250, "unidade": "g"},
+      {"nome": "Farinha de trigo", "quantidade": 250, "unidade": "g"},
+      {"nome": "Óleo vegetal", "quantidade": 100, "unidade": "ml"},
+      {"nome": "Fermento em pó", "quantidade": 1, "unidade": "c. sopa"},
+      {"nome": "Manteiga", "quantidade": 15, "unidade": "g"}
+    ],
+    "passos": [
+      "Pré-aqueça o forno a 180 °C e unte uma forma com manteiga e um pouco de farinha.",
+      "Bata os ovos com o açúcar durante 3 minutos até obter um creme fofo.",
+      "Adicione o iogurte natural e o óleo vegetal, misturando bem.",
+      "Incorpore a farinha peneirada com o fermento sem bater em excesso.",
+      "Verta na forma e leve ao forno cerca de 35 minutos (faça o teste do palito)."
+    ],
+    "notas": "Pode juntar raspa de limão ou laranja para um aroma especial."
+  },
+  {
+    "id": "arroz-doce-cremoso",
+    "nome": "Arroz Doce Cremoso à Portuguesa",
+    "categoria": "Sobremesas",
+    "porcoes": 6,
+    "tempo_minutos": 45,
+    "dificuldade": "Média",
+    "ingredientes": [
+      {"nome": "Arroz carolino", "quantidade": 200, "unidade": "g"},
+      {"nome": "Leite", "quantidade": 1, "unidade": "L"},
+      {"nome": "Açúcar", "quantidade": 180, "unidade": "g"},
+      {"nome": "Gemas de ovo", "quantidade": 3, "unidade": "unid."},
+      {"nome": "Manteiga", "quantidade": 20, "unidade": "g"},
+      {"nome": "Casca de limão", "quantidade": 1, "unidade": "unid."},
+      {"nome": "Pau de canela", "quantidade": 1, "unidade": "unid."},
+      {"nome": "Canela em pó", "quantidade": null, "unidade": "q.b."}
+    ],
+    "passos": [
+      "Coza o arroz num tacho com água apenas a cobrir e uma pitada de sal até absorver quase todo o líquido.",
+      "Aqueça o leite com a casca de limão e o pau de canela e vá adicionando aos poucos ao arroz, mexendo frequentemente.",
+      "Quando o arroz estiver macio e cremoso, junte o açúcar e a manteiga e mexa mais 5 minutos.",
+      "Retire do lume, tempere as gemas batidas com um pouco do arroz quente e envolva tudo rapidamente, levando 1 minuto ao lume brando sem ferver.",
+      "Distribua por taças e polvilhe com canela em pó depois de arrefecer."
+    ],
+    "notas": "Use arroz carolino para conseguir a cremosidade tradicional."
+  },
+  {
+    "id": "mousse-de-chocolate-caseira",
+    "nome": "Mousse de Chocolate Caseira",
+    "categoria": "Sobremesas",
+    "porcoes": 6,
+    "tempo_minutos": 25,
+    "dificuldade": "Média",
+    "ingredientes": [
+      {"nome": "Chocolate negro culinário", "quantidade": 200, "unidade": "g"},
+      {"nome": "Ovos", "quantidade": 6, "unidade": "unid."},
+      {"nome": "Açúcar", "quantidade": 80, "unidade": "g"},
+      {"nome": "Manteiga", "quantidade": 50, "unidade": "g"},
+      {"nome": "Sal", "quantidade": null, "unidade": "q.b."}
+    ],
+    "passos": [
+      "Derreta o chocolate partido em pedaços com a manteiga em banho-maria e deixe arrefecer ligeiramente.",
+      "Separe as gemas das claras.",
+      "Misture as gemas e metade do açúcar no chocolate morno.",
+      "Bata as claras em castelo firme com uma pitada de sal, juntando o restante açúcar no final.",
+      "Envolva delicadamente as claras no preparado de chocolate sem perder o ar.",
+      "Leve ao frigorífico pelo menos 3 horas antes de servir."
+    ],
+    "notas": "Quanto maior a percentagem de cacau (70%), mais intenso fica o sabor."
+  },
+  {
+    "id": "panquecas-fofas-de-aveia-e-banana",
+    "nome": "Panquecas Fofas de Aveia e Banana",
+    "categoria": "Sobremesas",
+    "porcoes": 2,
+    "tempo_minutos": 15,
+    "dificuldade": "Fácil",
+    "ingredientes": [
+      {"nome": "Banana madura", "quantidade": 2, "unidade": "unid."},
+      {"nome": "Ovos", "quantidade": 2, "unidade": "unid."},
+      {"nome": "Flocos de aveia", "quantidade": 100, "unidade": "g"},
+      {"nome": "Leite", "quantidade": 80, "unidade": "ml"},
+      {"nome": "Fermento em pó", "quantidade": 1, "unidade": "c. chá"},
+      {"nome": "Canela em pó", "quantidade": null, "unidade": "q.b."}
+    ],
+    "passos": [
+      "Triture a banana, os ovos, os flocos de aveia, o leite, o fermento e a canela até obter uma massa homogénea.",
+      "Deixe repousar 3 minutos para a aveia hidratar.",
+      "Aqueça uma frigideira antiaderente em lume médio e deite pequenas conchas de massa.",
+      "Cozinhe cerca de 2 minutos de cada lado até surgirem bolhas e ficarem douradas."
+    ],
+    "notas": "Sirva com fruta fresca, iogurte natural ou um fio de mel."
+  }
+]
