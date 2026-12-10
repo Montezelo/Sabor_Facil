@@ -16,7 +16,7 @@
   - Apresentou alternativas comparadas (interface Tkinter vs. CLI vs. Flask; armazenamento JSON com CRUD vs. leitura fixa; arquitetura modular vs. ficheiro único; detalhes de pesquisa, conversão de unidades e agregação da lista de compras).
 - **O que foi decidido / adaptado:**
   - Escolhi **Tkinter** por já vir incluído no Python (zero dependências externas, peso muito abaixo de 19 MB e forte impacto visual na demonstração).
-  - Escolhi armazenamento em **JSON local** com **criação, edição e eliminação de receitas**, acompanhado de **18 receitas variadas** em 4 categorias.
+  - Escolhi armazenamento em **JSON local** com **criação, edição e eliminação de receitas**, acompanhado de uma coleção inicial rica e variada em 4 categorias (expandida para **58 receitas**).
   - Optei por uma **estrutura modular** (`models.py`, `storage.py`, `logic.py`, `ui.py`, `main.py` e `tests/`) para separar claramente dados, lógica e interface gráfica.
   - Defini o nome **SaborFácil** e o tema visual claro em tons creme, terracota e verde-azeitona.
 - **O que aprendi:**
@@ -72,6 +72,17 @@
   - **Smoke test da UI (`UI_SMOKE_OK`):** confirmou o arranque do Tkinter, pesquisa, recálculo de porções e atualização da lista de compras sem erros.
 - **O que aprendi:**
   - Como estruturar testes automatizados com `unittest` e `tempfile.TemporaryDirectory` para testar escrita em ficheiros sem alterar os dados reais da aplicação.
+
+---
+
+## Fase 4.1 — Expansão da Coleção de Receitas (+40 Receitas)
+
+- **Objetivo:** Enriquecer a base de dados local para tornar a pesquisa por ingredientes e a lista de compras ainda mais completas na demonstração.
+- **Resumo do prompt / interação:**
+  - Pedi à IA para acrescentar mais 40 receitas ao ficheiro `data/receitas.json`.
+- **O que a IA gerou / verificações feitas:**
+  - Foram adicionadas 40 receitas (10 por categoria: *Entradas*, *Pratos Principais*, *Vegetariano* e *Sobremesas*), perfazendo um total de **58 receitas** com IDs únicos e unidades consistentes.
+  - Os testes unitários foram atualizados e executados novamente para validar o carregamento sem erros nem avisos de todas as 58 receitas, mantendo o projeto muito abaixo de 19 MB.
 
 ---
 

@@ -46,8 +46,8 @@ Todo o registo detalhado das interações, decisões técnicas e adaptações en
 
 **Opção A — A partir do GitHub:**
 ```bash
-git clone https://github.com/<teu-utilizador>/<nome-do-repositorio>.git
-cd <nome-do-repositorio>
+git clone https://github.com/Montezelo/Sabor_Facil.git
+cd <Sabor_Facil>
 ```
 
 **Opção B — A partir do ficheiro ZIP submetido no Moodle:**
@@ -67,7 +67,7 @@ python --version
 python main.py
 ```
 
-A janela gráfica do **SaborFácil** abrirá automaticamente com as **18 receitas iniciais** prontas a utilizar.
+A janela gráfica do **SaborFácil** abrirá automaticamente com as **58 receitas iniciais** prontas a utilizar.
 
 ### 4. Executar os testes unitários (opcional)
 
@@ -89,7 +89,7 @@ Receitas/
 ├── logic.py                 # Pesquisa, conversão de porções/unidades e lista de compras
 ├── ui.py                    # Interface gráfica desktop em Tkinter (tema SaborFácil)
 ├── data/
-│   └── receitas.json        # Coleção inicial de 18 receitas em 4 categorias
+│   └── receitas.json        # Coleção inicial de 58 receitas em 4 categorias
 ├── tests/
 │   └── test_saborfacil.py   # 14 testes unitários (unittest)
 ├── README.md                # Documentação do projeto
@@ -102,7 +102,7 @@ Receitas/
 ## Funcionalidades Implementadas
 
 1. **Coleção de receitas pré-carregadas e gestão completa (CRUD):**
-   - 18 receitas variadas organizadas em 4 categorias (*Entradas*, *Pratos Principais*, *Vegetariano* e *Sobremesas*).
+   - 58 receitas variadas organizadas em 4 categorias (*Entradas*, *Pratos Principais*, *Vegetariano* e *Sobremesas*).
    - Criar novas receitas, editar receitas existentes e apagar receitas (com diálogo de confirmação), guardando automaticamente em `data/receitas.json` através de escrita atómica.
 
 2. **Pesquisa avançada por ingredientes, nome e categoria:**

@@ -89,7 +89,7 @@ class TestArmazenamento(unittest.TestCase):
     def test_dataset_inicial_carrega_sem_avisos(self) -> None:
         receitas, avisos = carregar_receitas(CAMINHO_RECEITAS_PADRAO)
         self.assertEqual(avisos, [])
-        self.assertGreaterEqual(len(receitas), 15)
+        self.assertEqual(len(receitas), 58)
         categorias_presentes = {r.categoria for r in receitas}
         self.assertEqual(
             categorias_presentes,
