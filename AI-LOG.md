@@ -9,7 +9,6 @@
 
 ## Fase 1 — Levantamento de Requisitos e Decisões de Arquitetura
 
-- **Data:** `[10/12/2026]`
 - **Objetivo:** Definir todas as decisões técnicas e funcionais do projeto antes de escrever código, garantindo cumprimento do enunciado (Python, peso inferior a 19 MB, estruturas de dados claras, tratamento de erros e execução simples numa máquina limpa).
 - **Resumo do prompt / interação:**
   - Partilhei os requisitos do enunciado (tema "Aplicação de receitas", critérios de avaliação, regras de integridade e checklist de entrega) e iniciei uma entrevista guiada (`/grill-me`) para decidir cada componente do projeto passo a passo.
@@ -27,7 +26,6 @@
 
 ## Fase 2 — Modelos de Dados, Persistência JSON e Lógica de Negócio
 
-- **Data:** `[Preencher: data da sessão]`
 - **Objetivo:** Implementar as estruturas de dados, validação de entradas, persistência segura em ficheiro JSON e as regras centrais da aplicação (pesquisa, conversão de porções e lista de compras).
 - **Resumo do prompt / interação:**
   - Após fechar todas as decisões da entrevista, solicitei a implementação dos módulos base (`models.py`, `storage.py`, `logic.py`) e do ficheiro inicial `data/receitas.json`.
@@ -48,7 +46,6 @@
 
 ## Fase 3 — Interface Gráfica em Tkinter ("SaborFácil")
 
-- **Data:** `[Preencher: data da sessão]`
 - **Objetivo:** Construir uma interface gráfica intuitiva, responsiva e resistente a entradas inválidas do utilizador.
 - **Resumo do prompt / interação:**
   - Implementação de `ui.py` e `main.py` integrando todas as funções de `logic.py` e `storage.py`.
@@ -64,7 +61,6 @@
 
 ## Fase 4 — Testes Unitários e Validação Funcional
 
-- **Data:** `[Preencher: data da sessão]`
 - **Objetivo:** Confirmar automaticamente que todas as regras de negócio, validações e a própria interface gráfica funcionam sem erros.
 - **Resumo do prompt / interação:**
   - Criação de uma suite de testes com `unittest` em `tests/test_saborfacil.py` e execução de um teste rápido (*smoke test*) de inicialização da interface Tkinter.
@@ -81,7 +77,6 @@
 
 ## Fase 5 — Documentação e Preparação para Entrega
 
-- **Data:** `[Preencher: data da sessão]`
 - **Objetivo:** Produzir documentação clara para reprodução numa máquina limpa e preparar o repositório GitHub e a demonstração de 10 minutos.
 - **Resumo do prompt / interação:**
   - Geração do `README.md`, `AI-LOG.md` e `.gitignore` de acordo com os requisitos do enunciado, além da verificação do tamanho total do projeto (< 19 MB).
@@ -93,6 +88,6 @@
 
 ## Reflexão Final
 
-> *(Personaliza estas 2–3 linhas com a tua experiência pessoal antes da entrega!)*
+O uso de IA neste projeto ajuda bastante a tornar ideias em projetos completos, com rapidez e com interfaces acessíveis e práticas.
 
 Utilizar IA acelerou significativamente a criação da interface Tkinter e a escrita de testes abrangentes, permitindo focar a atenção na arquitetura do projeto, nos casos de erro e na validação prática de cada funcionalidade. A separação em módulos pequenos (`models.py`, `storage.py`, `logic.py`, `ui.py`) facilita compreender e explicar cada parte do código durante a demonstração.
