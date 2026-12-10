@@ -461,5 +461,1030 @@
       "Cozinhe cerca de 2 minutos de cada lado até surgirem bolhas e ficarem douradas."
     ],
     "notas": "Sirva com fruta fresca, iogurte natural ou um fio de mel."
+  },
+  {
+    "id": "creme-de-abobora-e-cenoura",
+    "nome": "Creme de Abóbora e Cenoura",
+    "categoria": "Entradas",
+    "porcoes": 4,
+    "tempo_minutos": 35,
+    "dificuldade": "Fácil",
+    "ingredientes": [
+      {"nome": "Abóbora limpa", "quantidade": 600, "unidade": "g"},
+      {"nome": "Cenoura", "quantidade": 3, "unidade": "unid."},
+      {"nome": "Batata", "quantidade": 200, "unidade": "g"},
+      {"nome": "Cebola", "quantidade": 1, "unidade": "unid."},
+      {"nome": "Alho", "quantidade": 2, "unidade": "dente"},
+      {"nome": "Azeite", "quantidade": 30, "unidade": "ml"},
+      {"nome": "Água", "quantidade": 1, "unidade": "L"},
+      {"nome": "Sal", "quantidade": null, "unidade": "q.b."}
+    ],
+    "passos": [
+      "Corte a abóbora, as cenouras, a batata, a cebola e o alho em pedaços médios.",
+      "Coloque tudo numa panela com a água e sal, e deixe cozer cerca de 25 minutos.",
+      "Triture com a varinha mágica até obter um creme aveludado.",
+      "Envolva o azeite em cru no final e sirva quente."
+    ],
+    "notas": "Fica delicioso com sementes de abóbora tostadas por cima."
+  },
+  {
+    "id": "sopa-de-legumes-da-avo",
+    "nome": "Sopa de Legumes da Avó",
+    "categoria": "Entradas",
+    "porcoes": 6,
+    "tempo_minutos": 40,
+    "dificuldade": "Fácil",
+    "ingredientes": [
+      {"nome": "Batata", "quantidade": 400, "unidade": "g"},
+      {"nome": "Courgette", "quantidade": 2, "unidade": "unid."},
+      {"nome": "Cenoura", "quantidade": 3, "unidade": "unid."},
+      {"nome": "Alho-francês", "quantidade": 1, "unidade": "unid."},
+      {"nome": "Cebola", "quantidade": 1, "unidade": "unid."},
+      {"nome": "Azeite", "quantidade": 40, "unidade": "ml"},
+      {"nome": "Água", "quantidade": 1.4, "unidade": "L"},
+      {"nome": "Sal", "quantidade": null, "unidade": "q.b."}
+    ],
+    "passos": [
+      "Lave, descasque e corte todos os legumes em cubos.",
+      "Leve-os a cozer numa panela com a água e uma pitada de sal durante 25 a 30 minutos.",
+      "Triture muito bem até ficar sem grumos.",
+      "Adicione o azeite, retifique o sal e deixe levantar fervura por mais 2 minutos."
+    ],
+    "notas": "Pode congelar em doses individuais para a semana."
+  },
+  {
+    "id": "cogumelos-salteados-com-alho",
+    "nome": "Cogumelos Salteados com Alho e Salsa",
+    "categoria": "Entradas",
+    "porcoes": 4,
+    "tempo_minutos": 15,
+    "dificuldade": "Fácil",
+    "ingredientes": [
+      {"nome": "Cogumelos frescos", "quantidade": 400, "unidade": "g"},
+      {"nome": "Alho", "quantidade": 4, "unidade": "dente"},
+      {"nome": "Azeite", "quantidade": 30, "unidade": "ml"},
+      {"nome": "Manteiga", "quantidade": 20, "unidade": "g"},
+      {"nome": "Salsa fresca", "quantidade": 1, "unidade": "ramo"},
+      {"nome": "Sumo de limão", "quantidade": 1, "unidade": "c. sopa"},
+      {"nome": "Sal", "quantidade": null, "unidade": "q.b."},
+      {"nome": "Pimenta preta", "quantidade": null, "unidade": "q.b."}
+    ],
+    "passos": [
+      "Limpe os cogumelos com papel de cozinha e lamine-os.",
+      "Aqueça o azeite e a manteiga numa frigideira larga em lume médio-alto.",
+      "Salteie os cogumelos sem mexer demasiado até dourarem bem.",
+      "Junte o alho picado, sal, pimenta e sumo de limão, cozinhando mais 2 minutos.",
+      "Polvilhe com salsa picada e sirva logo com pão rústico."
+    ],
+    "notas": "Evite encher demasiado a frigideira para os cogumelos alourarem em vez de cozerem."
+  },
+  {
+    "id": "ameijoas-a-bulhao-pato",
+    "nome": "Amêijoas à Bulhão Pato",
+    "categoria": "Entradas",
+    "porcoes": 4,
+    "tempo_minutos": 20,
+    "dificuldade": "Fácil",
+    "ingredientes": [
+      {"nome": "Amêijoas frescas", "quantidade": 1, "unidade": "kg"},
+      {"nome": "Alho", "quantidade": 5, "unidade": "dente"},
+      {"nome": "Coentros frescos", "quantidade": 1, "unidade": "ramo"},
+      {"nome": "Azeite", "quantidade": 60, "unidade": "ml"},
+      {"nome": "Vinho branco", "quantidade": 100, "unidade": "ml"},
+      {"nome": "Sumo de limão", "quantidade": 2, "unidade": "c. sopa"},
+      {"nome": "Sal", "quantidade": null, "unidade": "q.b."}
+    ],
+    "passos": [
+      "Lave bem as amêijoas depois de demolhadas em água com sal para libertar a areia.",
+      "Aqueça o azeite numa frigideira funda e aromatize com os dentes de alho esmagados.",
+      "Junte as amêijoas, regue com o vinho branco e tape durante 4 a 5 minutos até abrirem.",
+      "Desligue o lume, junte os coentros picados e o sumo de limão, agitando a frigideira.",
+      "Sirva imediatamente com fatias de pão para molhar no molho."
+    ],
+    "notas": "Descarte sempre as amêijoas que permanecerem fechadas após a cozedura."
+  },
+  {
+    "id": "ovos-verdes-tradicionais",
+    "nome": "Ovos Verdes Tradicionais",
+    "categoria": "Entradas",
+    "porcoes": 4,
+    "tempo_minutos": 30,
+    "dificuldade": "Média",
+    "ingredientes": [
+      {"nome": "Ovos", "quantidade": 6, "unidade": "unid."},
+      {"nome": "Salsa fresca", "quantidade": 1, "unidade": "ramo"},
+      {"nome": "Maionese", "quantidade": 2, "unidade": "c. sopa"},
+      {"nome": "Pão ralado", "quantidade": 100, "unidade": "g"},
+      {"nome": "Farinha de trigo", "quantidade": 40, "unidade": "g"},
+      {"nome": "Óleo vegetal", "quantidade": 250, "unidade": "ml"},
+      {"nome": "Sal", "quantidade": null, "unidade": "q.b."},
+      {"nome": "Pimenta preta", "quantidade": null, "unidade": "q.b."}
+    ],
+    "passos": [
+      "Coza 5 ovos durante 10 minutos, arrefeça-os, descasque e corte ao meio no sentido do comprimento.",
+      "Retire as gemas e esmague-as com salsa bem picada, maionese, sal e pimenta.",
+      "Recheie as claras cozidas com a pasta verde.",
+      "Passe os ovos recheados por farinha, pelo ovo restante batido e por pão ralado.",
+      "Frite em óleo quente até dourarem e escorra em papel absorvente."
+    ],
+    "notas": "Clássico petisco português, ótimo tanto morno como frio."
+  },
+  {
+    "id": "peixinhos-da-horta",
+    "nome": "Peixinhos da Horta",
+    "categoria": "Entradas",
+    "porcoes": 4,
+    "tempo_minutos": 25,
+    "dificuldade": "Fácil",
+    "ingredientes": [
+      {"nome": "Feijão-verde", "quantidade": 350, "unidade": "g"},
+      {"nome": "Farinha de trigo", "quantidade": 120, "unidade": "g"},
+      {"nome": "Ovos", "quantidade": 1, "unidade": "unid."},
+      {"nome": "Água com gás fria", "quantidade": 150, "unidade": "ml"},
+      {"nome": "Óleo vegetal", "quantidade": 300, "unidade": "ml"},
+      {"nome": "Sal", "quantidade": null, "unidade": "q.b."},
+      {"nome": "Pimenta preta", "quantidade": null, "unidade": "q.b."}
+    ],
+    "passos": [
+      "Arranje o feijão-verde retirando os fios laterais e escalde-o em água a ferver com sal durante 4 minutos; escorra e seque bem.",
+      "Prepare o polme misturando a farinha, o ovo, a água com gás bem fria, sal e pimenta até ficar liso.",
+      "Mergulhe as vagens de feijão-verde no polme e frite em óleo quente até ficarem douradas e crocantes.",
+      "Escorra sobre papel absorvente e sirva de imediato."
+    ],
+    "notas": "A água com gás bem fria garante um polme leve e muito estaladiço."
+  },
+  {
+    "id": "salada-caprese-fresca",
+    "nome": "Salada Caprese com Tomate e Mozzarella",
+    "categoria": "Entradas",
+    "porcoes": 4,
+    "tempo_minutos": 10,
+    "dificuldade": "Fácil",
+    "ingredientes": [
+      {"nome": "Tomate maduro", "quantidade": 400, "unidade": "g"},
+      {"nome": "Queijo mozzarella fresco", "quantidade": 250, "unidade": "g"},
+      {"nome": "Manjericão fresco", "quantidade": 1, "unidade": "ramo"},
+      {"nome": "Azeite", "quantidade": 35, "unidade": "ml"},
+      {"nome": "Vinagre balsâmico", "quantidade": 1, "unidade": "c. sopa"},
+      {"nome": "Oregãos", "quantidade": 1, "unidade": "c. chá"},
+      {"nome": "Sal", "quantidade": null, "unidade": "q.b."},
+      {"nome": "Pimenta preta", "quantidade": null, "unidade": "q.b."}
+    ],
+    "passos": [
+      "Corte o tomate e a mozzarella em rodelas de espessura semelhante.",
+      "Disponha as fatias alternadas num prato de servir com folhas frescas de manjericão.",
+      "Tempere com sal, pimenta, oregãos, azeite virgem extra e um fio de vinagre balsâmico."
+    ],
+    "notas": "Retire a mozzarella do frigorífico 10 minutos antes para realçar o sabor."
+  },
+  {
+    "id": "humus-de-grao-de-bico",
+    "nome": "Húmus Cremoso de Grão-de-Bico",
+    "categoria": "Entradas",
+    "porcoes": 6,
+    "tempo_minutos": 10,
+    "dificuldade": "Fácil",
+    "ingredientes": [
+      {"nome": "Grão-de-bico cozido", "quantidade": 400, "unidade": "g"},
+      {"nome": "Tahini", "quantidade": 2, "unidade": "c. sopa"},
+      {"nome": "Sumo de limão", "quantidade": 2, "unidade": "c. sopa"},
+      {"nome": "Alho", "quantidade": 1, "unidade": "dente"},
+      {"nome": "Azeite", "quantidade": 45, "unidade": "ml"},
+      {"nome": "Água", "quantidade": 40, "unidade": "ml"},
+      {"nome": "Cominhos em pó", "quantidade": 1, "unidade": "c. chá"},
+      {"nome": "Sal", "quantidade": null, "unidade": "q.b."}
+    ],
+    "passos": [
+      "Escorra o grão-de-bico e coloque-o num processador com o tahini, sumo de limão, alho, cominhos e sal.",
+      "Triture juntando o azeite e a água fria aos poucos até obter uma pasta muito cremosa.",
+      "Sirva numa taça com um fio de azeite e uma pitada de colorau."
+    ],
+    "notas": "Acompanha muito bem pão pita, tostas ou palitos de cenoura e pepino."
+  },
+  {
+    "id": "pao-de-alho-gratinado",
+    "nome": "Pão de Alho Gratinado com Queijo",
+    "categoria": "Entradas",
+    "porcoes": 4,
+    "tempo_minutos": 15,
+    "dificuldade": "Fácil",
+    "ingredientes": [
+      {"nome": "Pão rústico", "quantidade": 8, "unidade": "fatia"},
+      {"nome": "Manteiga", "quantidade": 60, "unidade": "g"},
+      {"nome": "Alho", "quantidade": 3, "unidade": "dente"},
+      {"nome": "Queijo ralado", "quantidade": 100, "unidade": "g"},
+      {"nome": "Salsa fresca", "quantidade": 1, "unidade": "ramo"},
+      {"nome": "Oregãos", "quantidade": 1, "unidade": "c. chá"}
+    ],
+    "passos": [
+      "Pré-aqueça o forno a 200 °C.",
+      "Misture a manteiga amolecida com o alho bem picado, a salsa e os oregãos.",
+      "Barre generosamente cada fatia de pão e polvilhe com o queijo ralado.",
+      "Leve ao forno durante 8 a 10 minutos até o queijo borbulhar e dourar."
+    ],
+    "notas": "Pode usar baguete cortada ao meio no sentido do comprimento."
+  },
+  {
+    "id": "sopa-de-feijao-verde-e-batata",
+    "nome": "Sopa de Feijão-Verde e Batata",
+    "categoria": "Entradas",
+    "porcoes": 4,
+    "tempo_minutos": 35,
+    "dificuldade": "Fácil",
+    "ingredientes": [
+      {"nome": "Batata", "quantidade": 450, "unidade": "g"},
+      {"nome": "Cenoura", "quantidade": 2, "unidade": "unid."},
+      {"nome": "Cebola", "quantidade": 1, "unidade": "unid."},
+      {"nome": "Feijão-verde", "quantidade": 200, "unidade": "g"},
+      {"nome": "Azeite", "quantidade": 30, "unidade": "ml"},
+      {"nome": "Água", "quantidade": 1.1, "unidade": "L"},
+      {"nome": "Sal", "quantidade": null, "unidade": "q.b."}
+    ],
+    "passos": [
+      "Coza a batata, a cenoura e a cebola em água com sal durante 20 minutos.",
+      "Triture a base até obter um creme suave.",
+      "Junte o feijão-verde cortado em juliana fina e deixe cozer por mais 8 minutos.",
+      "Finalize com azeite em cru e sirva."
+    ],
+    "notas": "Corte o feijão-verde bem fino para cozer rapidamente mantendo a cor verde viva."
+  },
+  {
+    "id": "bacalhau-com-natas",
+    "nome": "Bacalhau com Natas",
+    "categoria": "Pratos Principais",
+    "porcoes": 6,
+    "tempo_minutos": 55,
+    "dificuldade": "Média",
+    "ingredientes": [
+      {"nome": "Bacalhau demolhado desfiado", "quantidade": 600, "unidade": "g"},
+      {"nome": "Batata", "quantidade": 800, "unidade": "g"},
+      {"nome": "Cebola", "quantidade": 2, "unidade": "unid."},
+      {"nome": "Alho", "quantidade": 3, "unidade": "dente"},
+      {"nome": "Natas culinárias", "quantidade": 400, "unidade": "ml"},
+      {"nome": "Leite", "quantidade": 200, "unidade": "ml"},
+      {"nome": "Farinha de trigo", "quantidade": 30, "unidade": "g"},
+      {"nome": "Manteiga", "quantidade": 30, "unidade": "g"},
+      {"nome": "Azeite", "quantidade": 50, "unidade": "ml"},
+      {"nome": "Queijo ralado", "quantidade": 120, "unidade": "g"},
+      {"nome": "Sal", "quantidade": null, "unidade": "q.b."},
+      {"nome": "Pimenta preta", "quantidade": null, "unidade": "q.b."}
+    ],
+    "passos": [
+      "Corte as batatas em cubos pequenos e asse-as ou frite-as ligeiramente até ficarem macias.",
+      "Refogue a cebola em meias-luas e o alho picado no azeite até amolecerem; junte o bacalhau e envolva 5 minutos.",
+      "Prepare um molho cremoso derretendo a manteiga, juntando a farinha, o leite e as natas, temperando com sal e pimenta.",
+      "Envolva o bacalhau, as batatas e o molho, transfira para um tabuleiro de forno e cubra com queijo ralado.",
+      "Leve ao forno a 200 °C durante 20 minutos até ficar bem dourado."
+    ],
+    "notas": "Uma pitada de noz-moscada no molho faz toda a diferença."
+  },
+  {
+    "id": "carne-de-porco-a-alentejana",
+    "nome": "Carne de Porco à Alentejana",
+    "categoria": "Pratos Principais",
+    "porcoes": 4,
+    "tempo_minutos": 55,
+    "dificuldade": "Média",
+    "ingredientes": [
+      {"nome": "Carne de porco em cubos", "quantidade": 700, "unidade": "g"},
+      {"nome": "Amêijoas frescas", "quantidade": 500, "unidade": "g"},
+      {"nome": "Batata", "quantidade": 600, "unidade": "g"},
+      {"nome": "Alho", "quantidade": 4, "unidade": "dente"},
+      {"nome": "Massa de pimentão", "quantidade": 2, "unidade": "c. sopa"},
+      {"nome": "Vinho branco", "quantidade": 150, "unidade": "ml"},
+      {"nome": "Azeite", "quantidade": 50, "unidade": "ml"},
+      {"nome": "Coentros frescos", "quantidade": 1, "unidade": "ramo"},
+      {"nome": "Sal", "quantidade": null, "unidade": "q.b."}
+    ],
+    "passos": [
+      "Tempere os cubos de porco com massa de pimentão, alho picado, vinho branco e sal (idealmente deixe marinar 1 hora).",
+      "Frite ou asse as batatas cortadas em cubos até ficarem douradas.",
+      "Escorra a carne e aloure-a bem no azeite; depois junte a marinada e deixe cozinhar 15 minutos em lume brando.",
+      "Adicione as amêijoas bem lavadas e tape até abrirem.",
+      "Envolva com as batatas, polvilhe com coentros frescos e sirva com gomos de limão."
+    ],
+    "notas": "Sirva também com pickles picados à moda tradicional alentejana."
+  },
+  {
+    "id": "arroz-de-pato-a-antiga",
+    "nome": "Arroz de Pato à Antiga",
+    "categoria": "Pratos Principais",
+    "porcoes": 6,
+    "tempo_minutos": 90,
+    "dificuldade": "Difícil",
+    "ingredientes": [
+      {"nome": "Pato em pedaços", "quantidade": 1.2, "unidade": "kg"},
+      {"nome": "Arroz agulha", "quantidade": 400, "unidade": "g"},
+      {"nome": "Chouriço de carne", "quantidade": 150, "unidade": "g"},
+      {"nome": "Bacon em cubos", "quantidade": 100, "unidade": "g"},
+      {"nome": "Cebola", "quantidade": 1, "unidade": "unid."},
+      {"nome": "Alho", "quantidade": 3, "unidade": "dente"},
+      {"nome": "Cenoura", "quantidade": 1, "unidade": "unid."},
+      {"nome": "Azeite", "quantidade": 30, "unidade": "ml"},
+      {"nome": "Água", "quantidade": 1.5, "unidade": "L"},
+      {"nome": "Sal", "quantidade": null, "unidade": "q.b."}
+    ],
+    "passos": [
+      "Coza o pato em água com metade do chouriço, a cenoura, meia cebola e sal durante cerca de 50 minutos; coe e reserve o caldo.",
+      "Desfie o pato limpando ossos e peles.",
+      "Refogue a restante cebola, o alho e o bacon no azeite; junte o arroz e coza no dobro do volume do caldo de pato.",
+      "Num tabuleiro de forno, alterne camadas de arroz e pato desfiado, disponha rodelas de chouriço por cima e leve a tostar a 200 °C por 15 minutos."
+    ],
+    "notas": "Aproveitar o caldo da cozedura do pato dá ao arroz o sabor autêntico."
+  },
+  {
+    "id": "bitoque-a-portuguesa",
+    "nome": "Bitoque à Portuguesa com Ovo a Cavalo",
+    "categoria": "Pratos Principais",
+    "porcoes": 2,
+    "tempo_minutos": 25,
+    "dificuldade": "Fácil",
+    "ingredientes": [
+      {"nome": "Bifes de vaca", "quantidade": 350, "unidade": "g"},
+      {"nome": "Ovos", "quantidade": 2, "unidade": "unid."},
+      {"nome": "Batata", "quantidade": 400, "unidade": "g"},
+      {"nome": "Arroz agulha", "quantidade": 150, "unidade": "g"},
+      {"nome": "Alho", "quantidade": 3, "unidade": "dente"},
+      {"nome": "Manteiga", "quantidade": 25, "unidade": "g"},
+      {"nome": "Azeite", "quantidade": 25, "unidade": "ml"},
+      {"nome": "Vinho branco", "quantidade": 50, "unidade": "ml"},
+      {"nome": "Sal", "quantidade": null, "unidade": "q.b."},
+      {"nome": "Pimenta preta", "quantidade": null, "unidade": "q.b."}
+    ],
+    "passos": [
+      "Prepare o arroz branco solto e frite ou asse as batatas cortadas em palitos.",
+      "Tempere os bifes com sal e pimenta apenas no momento de cozinhar.",
+      "Frite os bifes numa frigideira bem quente com azeite, manteiga e alho esmagado (2 minutos de cada lado); retire e reserve.",
+      "Deglaceie a frigideira com o vinho branco para formar o molho e estrelhe os ovos.",
+      "Sirva cada bife regado com o molho, com um ovo estrelado por cima, arroz e batatas."
+    ],
+    "notas": "Se gostar, adicione uma folha de louro ao molho do bife."
+  },
+  {
+    "id": "jardineira-de-vitela",
+    "nome": "Jardineira de Vitela com Ervilhas",
+    "categoria": "Pratos Principais",
+    "porcoes": 4,
+    "tempo_minutos": 70,
+    "dificuldade": "Média",
+    "ingredientes": [
+      {"nome": "Carne de vitela para estufar", "quantidade": 650, "unidade": "g"},
+      {"nome": "Batata", "quantidade": 500, "unidade": "g"},
+      {"nome": "Cenoura", "quantidade": 2, "unidade": "unid."},
+      {"nome": "Ervilhas congeladas", "quantidade": 200, "unidade": "g"},
+      {"nome": "Tomate pelado", "quantidade": 250, "unidade": "g"},
+      {"nome": "Cebola", "quantidade": 1, "unidade": "unid."},
+      {"nome": "Alho", "quantidade": 2, "unidade": "dente"},
+      {"nome": "Vinho branco", "quantidade": 100, "unidade": "ml"},
+      {"nome": "Azeite", "quantidade": 35, "unidade": "ml"},
+      {"nome": "Água", "quantidade": 300, "unidade": "ml"},
+      {"nome": "Sal", "quantidade": null, "unidade": "q.b."}
+    ],
+    "passos": [
+      "Refogue a cebola e o alho picados no azeite e aloure a carne de vitela cortada em cubos.",
+      "Junte o tomate pelado e o vinho branco, deixando evaporar o álcool.",
+      "Acrescente a água, tempere com sal e deixe estufar tapado em lume brando durante 35 minutos.",
+      "Adicione as batatas em cubos e as cenouras às rodelas, cozinhando mais 15 minutos.",
+      "Junte as ervilhas nos últimos 8 minutos até todos os legumes ficarem tenros."
+    ],
+    "notas": "No dia seguinte o estufado fica ainda mais apurado."
+  },
+  {
+    "id": "arroz-de-marisco-simples",
+    "nome": "Arroz de Marisco Caseiro",
+    "categoria": "Pratos Principais",
+    "porcoes": 4,
+    "tempo_minutos": 45,
+    "dificuldade": "Média",
+    "ingredientes": [
+      {"nome": "Arroz carolino", "quantidade": 320, "unidade": "g"},
+      {"nome": "Camarão descascado", "quantidade": 300, "unidade": "g"},
+      {"nome": "Miolo de mexilhão", "quantidade": 200, "unidade": "g"},
+      {"nome": "Amêijoas frescas", "quantidade": 300, "unidade": "g"},
+      {"nome": "Tomate maduro", "quantidade": 250, "unidade": "g"},
+      {"nome": "Pimento vermelho", "quantidade": 1, "unidade": "unid."},
+      {"nome": "Cebola", "quantidade": 1, "unidade": "unid."},
+      {"nome": "Alho", "quantidade": 3, "unidade": "dente"},
+      {"nome": "Vinho branco", "quantidade": 100, "unidade": "ml"},
+      {"nome": "Água", "quantidade": 1, "unidade": "L"},
+      {"nome": "Azeite", "quantidade": 45, "unidade": "ml"},
+      {"nome": "Coentros frescos", "quantidade": 1, "unidade": "ramo"},
+      {"nome": "Sal", "quantidade": null, "unidade": "q.b."}
+    ],
+    "passos": [
+      "Faça um refogado aromático com azeite, cebola, alho, pimento vermelho em cubos e tomate picado.",
+      "Refresque com vinho branco e acrescente a água quente temperada com sal.",
+      "Quando ferver, junte o arroz carolino e deixe cozinhar 10 minutos.",
+      "Incorpore o camarão, o mexilhão e as amêijoas e cozinhe mais 5 a 6 minutos mantendo o arroz malandrinho.",
+      "Desligue o lume, polvilhe com coentros frescos picados e sirva de imediato."
+    ],
+    "notas": "Não deixe secar o caldo: o arroz de marisco deve ser servido bem caldoso."
+  },
+  {
+    "id": "lasanha-de-carne-gratinada",
+    "nome": "Lasanha de Carne Gratinada",
+    "categoria": "Pratos Principais",
+    "porcoes": 6,
+    "tempo_minutos": 70,
+    "dificuldade": "Média",
+    "ingredientes": [
+      {"nome": "Placas de lasanha", "quantidade": 250, "unidade": "g"},
+      {"nome": "Carne picada de vaca", "quantidade": 600, "unidade": "g"},
+      {"nome": "Tomate pelado", "quantidade": 500, "unidade": "g"},
+      {"nome": "Cebola", "quantidade": 1, "unidade": "unid."},
+      {"nome": "Alho", "quantidade": 2, "unidade": "dente"},
+      {"nome": "Leite", "quantidade": 500, "unidade": "ml"},
+      {"nome": "Farinha de trigo", "quantidade": 40, "unidade": "g"},
+      {"nome": "Manteiga", "quantidade": 40, "unidade": "g"},
+      {"nome": "Queijo ralado", "quantidade": 180, "unidade": "g"},
+      {"nome": "Azeite", "quantidade": 30, "unidade": "ml"},
+      {"nome": "Sal", "quantidade": null, "unidade": "q.b."}
+    ],
+    "passos": [
+      "Prepare o molho de carne refogando a cebola e o alho no azeite, juntando a carne picada, o tomate pelado e sal por 20 minutos.",
+      "Prepare o molho bechamel derretendo a manteiga, incorporando a farinha e juntando o leite aos poucos até engrossar.",
+      "Num tabuleiro, alterne camadas de molho de carne, placas de lasanha e bechamel.",
+      "Termine com bechamel e queijo ralado e leve ao forno a 190 °C durante 30 minutos."
+    ],
+    "notas": "Deixe repousar 10 minutos fora do forno antes de cortar para manter as camadas firmes."
+  },
+  {
+    "id": "frango-de-caril-com-arroz-basmati",
+    "nome": "Frango de Caril com Arroz Basmati",
+    "categoria": "Pratos Principais",
+    "porcoes": 4,
+    "tempo_minutos": 35,
+    "dificuldade": "Fácil",
+    "ingredientes": [
+      {"nome": "Peito de frango", "quantidade": 600, "unidade": "g"},
+      {"nome": "Arroz basmati", "quantidade": 300, "unidade": "g"},
+      {"nome": "Leite de coco", "quantidade": 400, "unidade": "ml"},
+      {"nome": "Cebola", "quantidade": 1, "unidade": "unid."},
+      {"nome": "Alho", "quantidade": 2, "unidade": "dente"},
+      {"nome": "Caril em pó", "quantidade": 3, "unidade": "c. chá"},
+      {"nome": "Azeite", "quantidade": 25, "unidade": "ml"},
+      {"nome": "Coentros frescos", "quantidade": 1, "unidade": "ramo"},
+      {"nome": "Sal", "quantidade": null, "unidade": "q.b."}
+    ],
+    "passos": [
+      "Coza o arroz basmati em água com sal (1,5 vezes o volume do arroz) durante 12 minutos.",
+      "Corte o frango em cubos, tempere com sal e aloure no azeite com a cebola e o alho picados.",
+      "Polvilhe o caril em pó, mexa bem 1 minuto e verta o leite de coco.",
+      "Deixe cozinhar em lume brando 15 minutos até o molho ficar cremoso e sirva com coentros e o arroz."
+    ],
+    "notas": "Pode adicionar cubos de manga no final para um contraste agridoce."
+  },
+  {
+    "id": "pescada-cozida-com-todos",
+    "nome": "Pescada Cozida com Todos",
+    "categoria": "Pratos Principais",
+    "porcoes": 4,
+    "tempo_minutos": 30,
+    "dificuldade": "Fácil",
+    "ingredientes": [
+      {"nome": "Postas de pescada", "quantidade": 600, "unidade": "g"},
+      {"nome": "Batata", "quantidade": 600, "unidade": "g"},
+      {"nome": "Ovos", "quantidade": 4, "unidade": "unid."},
+      {"nome": "Feijão-verde", "quantidade": 200, "unidade": "g"},
+      {"nome": "Cenoura", "quantidade": 2, "unidade": "unid."},
+      {"nome": "Cebola", "quantidade": 1, "unidade": "unid."},
+      {"nome": "Azeite", "quantidade": 60, "unidade": "ml"},
+      {"nome": "Sal", "quantidade": null, "unidade": "q.b."}
+    ],
+    "passos": [
+      "Coza as batatas, as cenouras e a cebola numa panela larga com água e sal durante 15 minutos.",
+      "Adicione o feijão-verde e os ovos bem lavados e coza mais 6 minutos.",
+      "Por fim, mergulhe as postas de pescada e cozinhe apenas 5 a 6 minutos para não se desfazerem.",
+      "Escorra tudo cuidadosamente e sirva bem regado com azeite virgem extra."
+    ],
+    "notas": "Refeição tradicional muito leve e equilibrada."
+  },
+  {
+    "id": "almondegas-em-molho-de-tomate",
+    "nome": "Almôndegas Caseiras em Molho de Tomate",
+    "categoria": "Pratos Principais",
+    "porcoes": 4,
+    "tempo_minutos": 45,
+    "dificuldade": "Fácil",
+    "ingredientes": [
+      {"nome": "Carne picada de vaca", "quantidade": 500, "unidade": "g"},
+      {"nome": "Pão ralado", "quantidade": 60, "unidade": "g"},
+      {"nome": "Ovos", "quantidade": 1, "unidade": "unid."},
+      {"nome": "Tomate pelado", "quantidade": 500, "unidade": "g"},
+      {"nome": "Cebola", "quantidade": 1, "unidade": "unid."},
+      {"nome": "Alho", "quantidade": 2, "unidade": "dente"},
+      {"nome": "Azeite", "quantidade": 30, "unidade": "ml"},
+      {"nome": "Oregãos", "quantidade": 1, "unidade": "c. chá"},
+      {"nome": "Sal", "quantidade": null, "unidade": "q.b."},
+      {"nome": "Pimenta preta", "quantidade": null, "unidade": "q.b."}
+    ],
+    "passos": [
+      "Misture a carne picada com o pão ralado, o ovo, sal, pimenta e metade do alho picado; molde bolinhas do tamanho de nozes.",
+      "Aloure as almôndegas numa frigideira com azeite e reserve.",
+      "Na mesma frigideira, refogue a cebola e o restante alho, junte o tomate pelado triturado e os oregãos.",
+      "Devolva as almôndegas ao molho e deixe cozinhar tapado em lume brando durante 20 minutos."
+    ],
+    "notas": "Combina perfeitamente com esparguete, arroz ou puré de batata."
+  },
+  {
+    "id": "lasanha-de-legumes-e-espinafres",
+    "nome": "Lasanha de Legumes e Espinafres",
+    "categoria": "Vegetariano",
+    "porcoes": 6,
+    "tempo_minutos": 60,
+    "dificuldade": "Média",
+    "ingredientes": [
+      {"nome": "Placas de lasanha", "quantidade": 250, "unidade": "g"},
+      {"nome": "Espinafres frescos", "quantidade": 250, "unidade": "g"},
+      {"nome": "Courgette", "quantidade": 2, "unidade": "unid."},
+      {"nome": "Cogumelos frescos", "quantidade": 250, "unidade": "g"},
+      {"nome": "Tomate pelado", "quantidade": 400, "unidade": "g"},
+      {"nome": "Leite", "quantidade": 450, "unidade": "ml"},
+      {"nome": "Farinha de trigo", "quantidade": 35, "unidade": "g"},
+      {"nome": "Manteiga", "quantidade": 35, "unidade": "g"},
+      {"nome": "Queijo ralado", "quantidade": 150, "unidade": "g"},
+      {"nome": "Azeite", "quantidade": 30, "unidade": "ml"},
+      {"nome": "Sal", "quantidade": null, "unidade": "q.b."}
+    ],
+    "passos": [
+      "Salteie a courgette em cubos, os cogumelos laminados e os espinafres no azeite com sal; junte o tomate pelado e cozinhe 10 minutos.",
+      "Prepare o molho bechamel com a manteiga, farinha e leite.",
+      "Monte camadas alternadas de legumes, placas de lasanha e bechamel num tabuleiro.",
+      "Polvilhe com queijo ralado e leve ao forno a 190 °C durante 30 minutos até gratinar."
+    ],
+    "notas": "Pode acrescentar beringela ou cenoura ralada ao recheio."
+  },
+  {
+    "id": "risotto-de-cogumelos",
+    "nome": "Risotto Cremoso de Cogumelos",
+    "categoria": "Vegetariano",
+    "porcoes": 4,
+    "tempo_minutos": 35,
+    "dificuldade": "Média",
+    "ingredientes": [
+      {"nome": "Arroz arbório", "quantidade": 320, "unidade": "g"},
+      {"nome": "Cogumelos frescos", "quantidade": 350, "unidade": "g"},
+      {"nome": "Cebola", "quantidade": 1, "unidade": "unid."},
+      {"nome": "Alho", "quantidade": 2, "unidade": "dente"},
+      {"nome": "Vinho branco", "quantidade": 100, "unidade": "ml"},
+      {"nome": "Caldo de legumes", "quantidade": 1, "unidade": "L"},
+      {"nome": "Queijo parmesão", "quantidade": 70, "unidade": "g"},
+      {"nome": "Manteiga", "quantidade": 40, "unidade": "g"},
+      {"nome": "Azeite", "quantidade": 20, "unidade": "ml"},
+      {"nome": "Sal", "quantidade": null, "unidade": "q.b."}
+    ],
+    "passos": [
+      "Salteie os cogumelos laminados no azeite e reserve metade para decorar.",
+      "No mesmo tacho, refogue a cebola e o alho picados em metade da manteiga; junte o arroz arbório e envolva 2 minutos.",
+      "Adicione o vinho branco e mexa até evaporar.",
+      "Junte o caldo de legumes quente uma concha de cada vez, mexendo frequentemente durante cerca de 18 minutos.",
+      "Fora do lume, envolva a restante manteiga, o queijo parmesão e os cogumelos reservados."
+    ],
+    "notas": "O caldo deve estar sempre bem quente para não interromper a cozedura do arroz."
+  },
+  {
+    "id": "hamburgueres-de-feijao-preto",
+    "nome": "Hambúrgueres de Feijão Preto e Aveia",
+    "categoria": "Vegetariano",
+    "porcoes": 4,
+    "tempo_minutos": 25,
+    "dificuldade": "Fácil",
+    "ingredientes": [
+      {"nome": "Feijão preto cozido", "quantidade": 400, "unidade": "g"},
+      {"nome": "Flocos de aveia", "quantidade": 80, "unidade": "g"},
+      {"nome": "Cebola", "quantidade": 1, "unidade": "unid."},
+      {"nome": "Alho", "quantidade": 2, "unidade": "dente"},
+      {"nome": "Ovos", "quantidade": 1, "unidade": "unid."},
+      {"nome": "Cominhos em pó", "quantidade": 1, "unidade": "c. chá"},
+      {"nome": "Colorau", "quantidade": 1, "unidade": "c. chá"},
+      {"nome": "Azeite", "quantidade": 20, "unidade": "ml"},
+      {"nome": "Sal", "quantidade": null, "unidade": "q.b."}
+    ],
+    "passos": [
+      "Escorra e seque bem o feijão preto; esmague-o com um garfo mantendo alguma textura.",
+      "Junte a aveia, a cebola e o alho bem picados, o ovo, os cominhos, o colorau e sal.",
+      "Molde 4 hambúrgueres firmes e leve ao frigorífico 10 minutos se necessário.",
+      "Grelhe numa frigideira com um fio de azeite cerca de 4 minutos de cada lado."
+    ],
+    "notas": "Sirva em pão de hambúrguer com alface, tomate e molho de iogurte."
+  },
+  {
+    "id": "chili-vegetariano-de-feijao",
+    "nome": "Chili Vegetariano de Feijão e Milho",
+    "categoria": "Vegetariano",
+    "porcoes": 4,
+    "tempo_minutos": 35,
+    "dificuldade": "Fácil",
+    "ingredientes": [
+      {"nome": "Feijão encarnado cozido", "quantidade": 400, "unidade": "g"},
+      {"nome": "Milho doce cozido", "quantidade": 150, "unidade": "g"},
+      {"nome": "Tomate pelado", "quantidade": 400, "unidade": "g"},
+      {"nome": "Pimento vermelho", "quantidade": 1, "unidade": "unid."},
+      {"nome": "Cebola", "quantidade": 1, "unidade": "unid."},
+      {"nome": "Alho", "quantidade": 2, "unidade": "dente"},
+      {"nome": "Cominhos em pó", "quantidade": 1, "unidade": "c. chá"},
+      {"nome": "Colorau", "quantidade": 1, "unidade": "c. chá"},
+      {"nome": "Azeite", "quantidade": 25, "unidade": "ml"},
+      {"nome": "Sal", "quantidade": null, "unidade": "q.b."}
+    ],
+    "passos": [
+      "Refogue a cebola, o alho e o pimento cortado em cubos no azeite durante 6 minutos.",
+      "Acrescente os cominhos e o colorau, mexendo bem.",
+      "Junte o tomate pelado, o feijão encarnado escorrido e o milho doce.",
+      "Cozinhe em lume brando durante 20 minutos até apurar e retifique o sal."
+    ],
+    "notas": "Fica excelente acompanhado com arroz branco ou tortilhas crocantes."
+  },
+  {
+    "id": "shakshuka-de-tomate-e-ovos",
+    "nome": "Shakshuka de Tomate, Pimento e Ovos",
+    "categoria": "Vegetariano",
+    "porcoes": 3,
+    "tempo_minutos": 25,
+    "dificuldade": "Fácil",
+    "ingredientes": [
+      {"nome": "Tomate pelado", "quantidade": 500, "unidade": "g"},
+      {"nome": "Ovos", "quantidade": 4, "unidade": "unid."},
+      {"nome": "Pimento vermelho", "quantidade": 1, "unidade": "unid."},
+      {"nome": "Cebola", "quantidade": 1, "unidade": "unid."},
+      {"nome": "Alho", "quantidade": 2, "unidade": "dente"},
+      {"nome": "Cominhos em pó", "quantidade": 1, "unidade": "c. chá"},
+      {"nome": "Colorau", "quantidade": 1, "unidade": "c. chá"},
+      {"nome": "Azeite", "quantidade": 25, "unidade": "ml"},
+      {"nome": "Salsa fresca", "quantidade": 1, "unidade": "ramo"},
+      {"nome": "Sal", "quantidade": null, "unidade": "q.b."}
+    ],
+    "passos": [
+      "Refogue a cebola, o alho e o pimento às tiras no azeite até ficarem macios.",
+      "Tempere com cominhos, colorau e sal, e junte o tomate pelado, deixando apurar 10 minutos.",
+      "Abra 4 pequenas cavidades no molho, parta um ovo em cada uma e tape a frigideira por 5 minutos até as claras firmarem.",
+      "Polvilhe com salsa fresca e sirva diretamente da frigideira com pão."
+    ],
+    "notas": "Pode esfarelar queijo feta por cima antes de servir."
+  },
+  {
+    "id": "quiche-de-espinafres-e-cogumelos",
+    "nome": "Quiche de Espinafres, Cogumelos e Queijo",
+    "categoria": "Vegetariano",
+    "porcoes": 6,
+    "tempo_minutos": 50,
+    "dificuldade": "Fácil",
+    "ingredientes": [
+      {"nome": "Massa quebrada", "quantidade": 1, "unidade": "unid."},
+      {"nome": "Espinafres frescos", "quantidade": 200, "unidade": "g"},
+      {"nome": "Cogumelos frescos", "quantidade": 250, "unidade": "g"},
+      {"nome": "Ovos", "quantidade": 4, "unidade": "unid."},
+      {"nome": "Natas culinárias", "quantidade": 200, "unidade": "ml"},
+      {"nome": "Queijo ralado", "quantidade": 120, "unidade": "g"},
+      {"nome": "Azeite", "quantidade": 15, "unidade": "ml"},
+      {"nome": "Sal", "quantidade": null, "unidade": "q.b."},
+      {"nome": "Pimenta preta", "quantidade": null, "unidade": "q.b."}
+    ],
+    "passos": [
+      "Pré-aqueça o forno a 180 °C e forre uma tarteira com a massa quebrada, picando o fundo com um garfo.",
+      "Salteie os cogumelos laminados e os espinafres no azeite até perderem o excesso de água.",
+      "Bata os ovos com as natas, metade do queijo ralado, sal e pimenta.",
+      "Espalhe os legumes sobre a massa, verta o preparado de ovos, cubra com o restante queijo e leve ao forno 35 minutos."
+    ],
+    "notas": "Fica deliciosa tanto quente como fria em piqueniques ou marmitas."
+  },
+  {
+    "id": "courgette-recheada-com-quinoa",
+    "nome": "Courgette Recheada com Quinoa e Legumes",
+    "categoria": "Vegetariano",
+    "porcoes": 4,
+    "tempo_minutos": 45,
+    "dificuldade": "Fácil",
+    "ingredientes": [
+      {"nome": "Courgette", "quantidade": 2, "unidade": "unid."},
+      {"nome": "Quinoa", "quantidade": 150, "unidade": "g"},
+      {"nome": "Tomate cherry", "quantidade": 150, "unidade": "g"},
+      {"nome": "Cebola", "quantidade": 1, "unidade": "unid."},
+      {"nome": "Alho", "quantidade": 2, "unidade": "dente"},
+      {"nome": "Queijo ralado", "quantidade": 80, "unidade": "g"},
+      {"nome": "Azeite", "quantidade": 25, "unidade": "ml"},
+      {"nome": "Oregãos", "quantidade": 1, "unidade": "c. chá"},
+      {"nome": "Sal", "quantidade": null, "unidade": "q.b."}
+    ],
+    "passos": [
+      "Coza a quinoa lavada no dobro do volume de água com sal durante 15 minutos.",
+      "Corte as courgettes ao meio no sentido do comprimento e retire parte da polpa com uma colher.",
+      "Refogue a cebola, o alho, a polpa da courgette picada e os tomates cherry no azeite; envolva a quinoa cozida e oregãos.",
+      "Recheie as metades de courgette, polvilhe com queijo ralado e leve ao forno a 190 °C durante 25 minutos."
+    ],
+    "notas": "Tempere o interior das courgettes com um fio de azeite e sal antes de rechear."
+  },
+  {
+    "id": "strogonoff-de-cogumelos",
+    "nome": "Strogonoff de Cogumelos",
+    "categoria": "Vegetariano",
+    "porcoes": 4,
+    "tempo_minutos": 25,
+    "dificuldade": "Fácil",
+    "ingredientes": [
+      {"nome": "Cogumelos frescos", "quantidade": 500, "unidade": "g"},
+      {"nome": "Cebola", "quantidade": 1, "unidade": "unid."},
+      {"nome": "Alho", "quantidade": 2, "unidade": "dente"},
+      {"nome": "Natas culinárias", "quantidade": 200, "unidade": "ml"},
+      {"nome": "Polpa de tomate", "quantidade": 2, "unidade": "c. sopa"},
+      {"nome": "Mostarda", "quantidade": 1, "unidade": "c. sopa"},
+      {"nome": "Manteiga", "quantidade": 25, "unidade": "g"},
+      {"nome": "Azeite", "quantidade": 15, "unidade": "ml"},
+      {"nome": "Sal", "quantidade": null, "unidade": "q.b."},
+      {"nome": "Pimenta preta", "quantidade": null, "unidade": "q.b."}
+    ],
+    "passos": [
+      "Refogue a cebola e o alho picados no azeite e manteiga.",
+      "Junte os cogumelos laminados e salteie em lume forte durante 6 minutos.",
+      "Envolva a polpa de tomate e a mostarda, depois adicione as natas e tempere com sal e pimenta.",
+      "Cozinhe em lume brando mais 5 minutos até o molho ficar aveludado."
+    ],
+    "notas": "Sirva com arroz branco e batata palha crocante."
+  },
+  {
+    "id": "ratatouille-no-forno",
+    "nome": "Ratatouille de Legumes no Forno",
+    "categoria": "Vegetariano",
+    "porcoes": 4,
+    "tempo_minutos": 55,
+    "dificuldade": "Média",
+    "ingredientes": [
+      {"nome": "Courgette", "quantidade": 2, "unidade": "unid."},
+      {"nome": "Beringela", "quantidade": 1, "unidade": "unid."},
+      {"nome": "Tomate maduro", "quantidade": 400, "unidade": "g"},
+      {"nome": "Pimento vermelho", "quantidade": 1, "unidade": "unid."},
+      {"nome": "Tomate pelado", "quantidade": 300, "unidade": "g"},
+      {"nome": "Cebola", "quantidade": 1, "unidade": "unid."},
+      {"nome": "Alho", "quantidade": 2, "unidade": "dente"},
+      {"nome": "Azeite", "quantidade": 45, "unidade": "ml"},
+      {"nome": "Oregãos", "quantidade": 1, "unidade": "c. chá"},
+      {"nome": "Sal", "quantidade": null, "unidade": "q.b."}
+    ],
+    "passos": [
+      "Pré-aqueça o forno a 190 °C.",
+      "Faça um molho base refogando cebola, alho, pimento picado e tomate pelado em metade do azeite; espalhe no fundo de uma assadeira.",
+      "Corte a courgette, a beringela e o tomate maduro em rodelas finas e disponha-as alternadas sobre o molho.",
+      "Regue com o restante azeite, tempere com sal e oregãos e leve ao forno 40 minutos até os legumes ficarem tenros."
+    ],
+    "notas": "Excelente como prato principal leve ou acompanhamento de peixe e carne."
+  },
+  {
+    "id": "bolonhesa-de-lentilhas",
+    "nome": "Esparguete à Bolonhesa de Lentilhas",
+    "categoria": "Vegetariano",
+    "porcoes": 4,
+    "tempo_minutos": 35,
+    "dificuldade": "Fácil",
+    "ingredientes": [
+      {"nome": "Esparguete", "quantidade": 350, "unidade": "g"},
+      {"nome": "Lentilhas castanhas cozidas", "quantidade": 400, "unidade": "g"},
+      {"nome": "Tomate pelado", "quantidade": 400, "unidade": "g"},
+      {"nome": "Cenoura", "quantidade": 1, "unidade": "unid."},
+      {"nome": "Cebola", "quantidade": 1, "unidade": "unid."},
+      {"nome": "Alho", "quantidade": 2, "unidade": "dente"},
+      {"nome": "Azeite", "quantidade": 25, "unidade": "ml"},
+      {"nome": "Oregãos", "quantidade": 1, "unidade": "c. chá"},
+      {"nome": "Sal", "quantidade": null, "unidade": "q.b."},
+      {"nome": "Pimenta preta", "quantidade": null, "unidade": "q.b."}
+    ],
+    "passos": [
+      "Refogue a cebola, o alho picado e a cenoura ralada no azeite durante 5 minutos.",
+      "Junte as lentilhas escorridas, o tomate pelado triturado, oregãos, sal e pimenta, deixando cozinhar 15 minutos em lume brando.",
+      "Coza o esparguete em água abundante com sal até ficar al dente.",
+      "Escorra a massa, envolva no molho de lentilhas e sirva."
+    ],
+    "notas": "Alternativa vegetariana rica em proteína e muito económica."
+  },
+  {
+    "id": "serradura-portuguesa",
+    "nome": "Serradura Portuguesa",
+    "categoria": "Sobremesas",
+    "porcoes": 6,
+    "tempo_minutos": 20,
+    "dificuldade": "Fácil",
+    "ingredientes": [
+      {"nome": "Natas para bater", "quantidade": 400, "unidade": "ml"},
+      {"nome": "Leite condensado", "quantidade": 395, "unidade": "g"},
+      {"nome": "Bolacha Maria", "quantidade": 200, "unidade": "g"}
+    ],
+    "passos": [
+      "Triture as bolachas Maria até ficarem em pó fino semelhante a serradura.",
+      "Bata as natas bem frias até ganharem volume firme.",
+      "Envolva delicadamente o leite condensado nas natas batidas sem perder o ar.",
+      "Numa taça grande ou taças individuais, alterne camadas de bolacha ralada e creme, terminando com bolacha.",
+      "Leve ao frigorífico pelo menos 3 horas antes de servir."
+    ],
+    "notas": "Coloque a taça e as varas no congelador 10 minutos antes para bater as natas mais depressa."
+  },
+  {
+    "id": "salame-de-chocolate",
+    "nome": "Salame de Chocolate Tradicional",
+    "categoria": "Sobremesas",
+    "porcoes": 10,
+    "tempo_minutos": 20,
+    "dificuldade": "Fácil",
+    "ingredientes": [
+      {"nome": "Bolacha Maria", "quantidade": 250, "unidade": "g"},
+      {"nome": "Cacau em pó", "quantidade": 100, "unidade": "g"},
+      {"nome": "Açúcar", "quantidade": 150, "unidade": "g"},
+      {"nome": "Manteiga", "quantidade": 150, "unidade": "g"},
+      {"nome": "Ovos", "quantidade": 2, "unidade": "unid."}
+    ],
+    "passos": [
+      "Parta as bolachas Maria em pedaços pequenos à mão (sem reduzir totalmente a pó).",
+      "Misture a manteiga amolecida com o açúcar e o cacau em pó até obter um creme homogéneo.",
+      "Junte os ovos e envolva bem, acrescentando depois as bolachas partidas.",
+      "Molde um rolo compacto sobre papel de alumínio ou película aderente e leve ao frigorífico pelo menos 4 horas antes de fatiar."
+    ],
+    "notas": "Se preferir sem ovos crus, substitua os ovos por 60 ml de leite."
+  },
+  {
+    "id": "baba-de-camelo",
+    "nome": "Baba de Camelo Caseira",
+    "categoria": "Sobremesas",
+    "porcoes": 6,
+    "tempo_minutos": 20,
+    "dificuldade": "Fácil",
+    "ingredientes": [
+      {"nome": "Leite condensado cozido", "quantidade": 395, "unidade": "g"},
+      {"nome": "Ovos", "quantidade": 5, "unidade": "unid."},
+      {"nome": "Amêndoa laminada", "quantidade": 30, "unidade": "g"},
+      {"nome": "Sal", "quantidade": null, "unidade": "q.b."}
+    ],
+    "passos": [
+      "Separe as gemas das claras.",
+      "Misture muito bem o leite condensado cozido com as gemas até ficar um creme liso.",
+      "Bata as claras em castelo firme com uma pitada de sal.",
+      "Envolva suavemente as claras no preparado de leite condensado sem bater.",
+      "Leve ao frigorífico no mínimo 4 horas e decore com amêndoa laminada tostada."
+    ],
+    "notas": "Sobremesa portuguesa clássica com apenas três ingredientes principais."
+  },
+  {
+    "id": "pudim-flan-classico",
+    "nome": "Pudim Flan Clássico",
+    "categoria": "Sobremesas",
+    "porcoes": 8,
+    "tempo_minutos": 65,
+    "dificuldade": "Média",
+    "ingredientes": [
+      {"nome": "Ovos", "quantidade": 6, "unidade": "unid."},
+      {"nome": "Leite", "quantidade": 500, "unidade": "ml"},
+      {"nome": "Açúcar", "quantidade": 200, "unidade": "g"},
+      {"nome": "Caramelo líquido", "quantidade": 4, "unidade": "c. sopa"},
+      {"nome": "Casca de limão", "quantidade": 1, "unidade": "unid."}
+    ],
+    "passos": [
+      "Aqueça o leite com a casca de limão sem deixar ferver; retire a casca e deixe amornar.",
+      "Bata os ovos com o açúcar sem fazer espuma em excesso e junte o leite morno em fio.",
+      "Barre uma forma de pudim com caramelo líquido e verta o preparado coado.",
+      "Coza em banho-maria no forno a 180 °C durante cerca de 50 minutos; arrefeça bem antes de desenformar."
+    ],
+    "notas": "Coar o preparado antes de ir ao forno garante uma textura perfeitamente lisa."
+  },
+  {
+    "id": "tarte-de-maca-e-canela",
+    "nome": "Tarte de Maçã e Canela",
+    "categoria": "Sobremesas",
+    "porcoes": 8,
+    "tempo_minutos": 50,
+    "dificuldade": "Fácil",
+    "ingredientes": [
+      {"nome": "Massa folhada", "quantidade": 1, "unidade": "unid."},
+      {"nome": "Maçã", "quantidade": 4, "unidade": "unid."},
+      {"nome": "Açúcar", "quantidade": 60, "unidade": "g"},
+      {"nome": "Manteiga", "quantidade": 30, "unidade": "g"},
+      {"nome": "Sumo de limão", "quantidade": 1, "unidade": "c. sopa"},
+      {"nome": "Canela em pó", "quantidade": 1, "unidade": "c. chá"}
+    ],
+    "passos": [
+      "Pré-aqueça o forno a 190 °C e forre uma tarteira com a massa folhada.",
+      "Descasque as maçãs, corte-as em lâminas finas e envolva-as com sumo de limão.",
+      "Disponha as fatias de maçã em espiral sobre a massa.",
+      "Polvilhe com o açúcar misturado com canela, distribua pedacinhos de manteiga e leve ao forno 35 minutos até dourar."
+    ],
+    "notas": "Sirva morna com uma bola de gelado de baunilha."
+  },
+  {
+    "id": "bolo-de-cenoura-com-chocolate",
+    "nome": "Bolo de Cenoura com Cobertura de Chocolate",
+    "categoria": "Sobremesas",
+    "porcoes": 10,
+    "tempo_minutos": 55,
+    "dificuldade": "Fácil",
+    "ingredientes": [
+      {"nome": "Cenoura", "quantidade": 3, "unidade": "unid."},
+      {"nome": "Ovos", "quantidade": 4, "unidade": "unid."},
+      {"nome": "Açúcar", "quantidade": 250, "unidade": "g"},
+      {"nome": "Farinha de trigo", "quantidade": 250, "unidade": "g"},
+      {"nome": "Óleo vegetal", "quantidade": 150, "unidade": "ml"},
+      {"nome": "Fermento em pó", "quantidade": 1, "unidade": "c. sopa"},
+      {"nome": "Chocolate negro culinário", "quantidade": 150, "unidade": "g"},
+      {"nome": "Natas culinárias", "quantidade": 100, "unidade": "ml"}
+    ],
+    "passos": [
+      "Pré-aqueça o forno a 180 °C e unte uma forma.",
+      "Triture muito bem as cenouras descascadas com os ovos e o óleo vegetal.",
+      "Numa taça, junte o açúcar, a farinha e o fermento ao preparado de cenoura e envolva sem bater demais.",
+      "Leve ao forno durante 40 minutos (verifique com um palito).",
+      "Derreta o chocolate com as natas e regue o bolo depois de desenformado."
+    ],
+    "notas": "Fica super húmido e conserva-se fofo durante vários dias."
+  },
+  {
+    "id": "cheesecake-de-frutos-vermelhos",
+    "nome": "Cheesecake Frio de Frutos Vermelhos",
+    "categoria": "Sobremesas",
+    "porcoes": 8,
+    "tempo_minutos": 30,
+    "dificuldade": "Média",
+    "ingredientes": [
+      {"nome": "Bolacha digestiva", "quantidade": 200, "unidade": "g"},
+      {"nome": "Manteiga", "quantidade": 80, "unidade": "g"},
+      {"nome": "Queijo creme", "quantidade": 400, "unidade": "g"},
+      {"nome": "Natas para bater", "quantidade": 200, "unidade": "ml"},
+      {"nome": "Açúcar", "quantidade": 100, "unidade": "g"},
+      {"nome": "Compota de frutos vermelhos", "quantidade": 180, "unidade": "g"}
+    ],
+    "passos": [
+      "Triture as bolachas e misture-as com a manteiga derretida; pressione bem no fundo de uma forma de aro amovível.",
+      "Bata o queijo creme com o açúcar até ficar cremoso.",
+      "Bata as natas frias em chantilly firme e envolva delicadamente no creme de queijo.",
+      "Verta sobre a base de bolacha, alise e leve ao frigorífico pelo menos 4 horas.",
+      "Cubra com a compota de frutos vermelhos antes de desenformar e servir."
+    ],
+    "notas": "Não precisa de forno nem de folhas de gelatina se as natas ficarem bem firmes."
+  },
+  {
+    "id": "rabanadas-tradicionais",
+    "nome": "Rabanadas Tradicionais com Canela",
+    "categoria": "Sobremesas",
+    "porcoes": 6,
+    "tempo_minutos": 25,
+    "dificuldade": "Fácil",
+    "ingredientes": [
+      {"nome": "Pão rústico", "quantidade": 12, "unidade": "fatia"},
+      {"nome": "Leite", "quantidade": 400, "unidade": "ml"},
+      {"nome": "Ovos", "quantidade": 3, "unidade": "unid."},
+      {"nome": "Açúcar", "quantidade": 120, "unidade": "g"},
+      {"nome": "Canela em pó", "quantidade": 2, "unidade": "c. chá"},
+      {"nome": "Casca de limão", "quantidade": 1, "unidade": "unid."},
+      {"nome": "Óleo vegetal", "quantidade": 250, "unidade": "ml"}
+    ],
+    "passos": [
+      "Aqueça o leite com a casca de limão e 2 colheres de sopa do açúcar; deixe amornar.",
+      "Passe rapidamente cada fatia de pão pelo leite aromatizado e depois pelos ovos batidos.",
+      "Frite em óleo quente até dourarem de ambos os lados e escorra em papel absorvente.",
+      "Passe as rabanadas ainda mornas pelo restante açúcar misturado com canela."
+    ],
+    "notas": "Use pão de véspera para absorver o leite sem se desfazer."
+  },
+  {
+    "id": "leite-creme-queimado",
+    "nome": "Leite-Creme Queimado",
+    "categoria": "Sobremesas",
+    "porcoes": 6,
+    "tempo_minutos": 30,
+    "dificuldade": "Média",
+    "ingredientes": [
+      {"nome": "Leite", "quantidade": 1, "unidade": "L"},
+      {"nome": "Gemas de ovo", "quantidade": 6, "unidade": "unid."},
+      {"nome": "Açúcar", "quantidade": 180, "unidade": "g"},
+      {"nome": "Amido de milho", "quantidade": 40, "unidade": "g"},
+      {"nome": "Casca de limão", "quantidade": 1, "unidade": "unid."},
+      {"nome": "Pau de canela", "quantidade": 1, "unidade": "unid."}
+    ],
+    "passos": [
+      "Ferva 850 ml de leite com a casca de limão e o pau de canela.",
+      "Numa taça, misture o amido de milho com os restantes 150 ml de leite frio, 130 g de açúcar e as gemas.",
+      "Verta o leite quente coado aos poucos sobre as gemas, mexendo sempre, e leve novamente ao lume brando até engrossar sem ferver.",
+      "Distribua por taças ou travessa e deixe arrefecer completamente.",
+      "Polvilhe com o restante açúcar e queime com maçarico ou ferro próprio mesmo antes de servir."
+    ],
+    "notas": "Mexa continuamente com varas em lume brando para evitar grumos."
+  },
+  {
+    "id": "crumble-de-maca-e-aveia",
+    "nome": "Crumble de Maçã e Aveia",
+    "categoria": "Sobremesas",
+    "porcoes": 6,
+    "tempo_minutos": 40,
+    "dificuldade": "Fácil",
+    "ingredientes": [
+      {"nome": "Maçã", "quantidade": 5, "unidade": "unid."},
+      {"nome": "Flocos de aveia", "quantidade": 120, "unidade": "g"},
+      {"nome": "Farinha de trigo", "quantidade": 80, "unidade": "g"},
+      {"nome": "Açúcar", "quantidade": 90, "unidade": "g"},
+      {"nome": "Manteiga", "quantidade": 80, "unidade": "g"},
+      {"nome": "Sumo de limão", "quantidade": 1, "unidade": "c. sopa"},
+      {"nome": "Canela em pó", "quantidade": 1, "unidade": "c. chá"}
+    ],
+    "passos": [
+      "Pré-aqueça o forno a 180 °C.",
+      "Descasque e corte as maçãs em cubos, envolva-as com sumo de limão, canela e 20 g do açúcar, e coloque numa assadeira.",
+      "Numa taça, trabalhe com a ponta dos dedos a farinha, os flocos de aveia, o restante açúcar e a manteiga fria em cubos até formar uma areia grossa.",
+      "Espalhe a cobertura sobre as maçãs e leve ao forno 30 minutos até ficar bem crocante e dourado."
+    ],
+    "notas": "Sirva morno acompanhado de iogurte grego natural ou gelado."
   }
 ]
