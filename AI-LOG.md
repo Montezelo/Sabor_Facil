@@ -9,7 +9,7 @@
 
 ## Fase 1 — Levantamento de Requisitos e Decisões de Arquitetura
 
-- **Data:** `[Preencher: data da sessão]`
+- **Data:** `[10/12/2026]`
 - **Objetivo:** Definir todas as decisões técnicas e funcionais do projeto antes de escrever código, garantindo cumprimento do enunciado (Python, peso inferior a 19 MB, estruturas de dados claras, tratamento de erros e execução simples numa máquina limpa).
 - **Resumo do prompt / interação:**
   - Partilhei os requisitos do enunciado (tema "Aplicação de receitas", critérios de avaliação, regras de integridade e checklist de entrega) e iniciei uma entrevista guiada (`/grill-me`) para decidir cada componente do projeto passo a passo.
