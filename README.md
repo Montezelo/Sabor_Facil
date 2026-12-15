@@ -31,7 +31,7 @@ Todo o registo detalhado das interações, decisões técnicas e adaptações en
 
 - **Python 3.9 ou superior** (com o módulo `tkinter`, incluído por defeito nas instalações oficiais do Python em Windows e macOS).
 - **Nenhuma dependência externa (`pip install` não é necessário).**
-- Espaço em disco inferior a **1 MB** (muito abaixo do limite máximo de 19 MB).
+- Espaço em disco inferior a **1 MB** 
 
 > **Nota para Linux (Ubuntu/Debian):** caso o `tkinter` não venha pré-instalado com o Python do sistema, instale-o com:
 > ```bash
